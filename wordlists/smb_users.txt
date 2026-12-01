@@ -1,0 +1,6 @@
+user
+root
+postgres
+msfadmin
+service
+tomcat55
